@@ -3,7 +3,7 @@
 # some supplemental teams taken from BW OU samples thread 1 (2021), with modification:
 # https://www.smogon.com/forums/threads/bw-ou-samples-thread.3686880/ 
 
-://pokepast.es/50f999f614051130 # sand teams
+https://pokepast.es/50f999f614051130 # sand teams
 https://pokepast.es/6ab47d324a305d93
 https://pokepast.es/ee206d94251dd3f5
 https://pokepast.es/c54013ed9d444d1f
