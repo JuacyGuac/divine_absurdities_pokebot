@@ -1,4 +1,4 @@
-# [divine_absurdities_pokebot]
+# divine_absurdities_pokebot
 
 A bot that plays generation 5 OU competitive singles pokemon.
 
@@ -25,44 +25,46 @@ The bot is designed to be
 1. Install and run a local Pokémon Showdown server
    Requires Node.js 18 or later.
    Clone the Pokémon Showdown repository and install its dependencies:
-   [git clone https://github.com/smogon/pokemon-showdown.git
-   cd pokemon-showdown
-   npm install]
+   `git clone https://github.com/smogon/pokemon-showdown.git`
+   `cd pokemon-showdown`
+   `npm install`
    Create the local server configuration:
-   [cp config/config-example.js config/config.js]
+   `cp config/config-example.js config/config.js`
    On Windows PowerShell, use:
-   [Copy-Item config/config-example.js config/config.js]
+   `Copy-Item config/config-example.js config/config.js`
    Start the server:
-   [node pokemon-showdown start --no-security]
+   `node pokemon-showdown start --no-security`
 
 2. Clone this repository
    Open a second terminal and clone the bot repository:
-   [git clone <repository-url>
-   cd divine_absurdities_pokebot]
+   `git clone <repository-url>`
+   `cd divine_absurdities_pokebot`
 
 3. Install Python and Node dependencies
    Requires Python 3.10 or later
    From the root directory of this repository, run:
-   [python -m pip install -e .]
+   `python -m pip install -e .`
+   install @smogon/calc:
+   `npm ci`
    To also install development dependencies (including pytest):
-   [python -m pip install -e ".[dev]"]
+   `python -m pip install -e ".[dev]"`
    The -e flag installs the project in editable mode, so changes to the source code are reflected without reinstalling the package.
 
 4. Download Pokémon usage statistics
    The bot uses historical Smogon usage statistics to construct opponent belief distributions.
    Download the desired month's statistics:
-   [python scripts/download_stats.py --month YYYY-MM]
+   `python scripts/download_stats.py --month YYYY-MM`
    Replace YYYY-MM with the desired year and month (for example, 2026-10).
 
 ## Usage
 
 - To run the evaluation:
   while the local pokemon showdown server is running
-  run "python scripts/run_eval.py"
+  `python scripts/run_eval.py`
 - Play against the bot yourself:
   while the local pokemon showdown server is running
-  run "python scripts/play_me.py"
-  then, in the local showdown server, send the bot a challenge. it will accept automatically
+  `python scripts/play_me.py`
+  then, in the local showdown server, find user "PokeBot" and send it a challenge. it will accept automatically.
 
 ## Limitations
 
@@ -78,4 +80,4 @@ Smogon Usage Statistics (https://www.smogon.com/stats/)
 
 ## AI disclosure
 
-OpenAI ChatGPT, used for development assistance.
+Claude and ChatGPT used for development assistance.
