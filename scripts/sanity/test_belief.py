@@ -1,7 +1,8 @@
 from collections import Counter
 from pokebot.belief import UsageDB
+from pokebot.paths import stats_file
 
-db = UsageDB("stats/gen5ou-1500.json")
+db = UsageDB(stats_file("2026-10"))
 for _ in range(5):
     print(db.sample_set("latios"))
 

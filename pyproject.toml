@@ -13,3 +13,6 @@ dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 include = ["pokebot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
