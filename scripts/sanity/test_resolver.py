@@ -1,6 +1,6 @@
-from simstate import SimState, make_mon, team_dict
-from resolver import cell_value
-from utility_heuristic import heuristic_1
+from pokebot.simstate import SimState, make_mon, team_dict
+from pokebot.resolver import cell_value
+from pokebot.heuristics import heuristic_1
 
 def evs(hp=0, atk=0, df=0, spa=0, spd=0, spe=0):
     return {"hp": hp, "atk": atk, "def": df, "spa": spa, "spd": spd, "spe": spe}

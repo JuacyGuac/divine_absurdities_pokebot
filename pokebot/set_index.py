@@ -1,5 +1,5 @@
-from belief import toid
-from teams_pool import parse_team
+from pokebot.belief import toid
+from pokebot.teams import parse_team
 
 EV_KEYS = ["hp", "atk", "def", "spa", "spd", "spe"]
 

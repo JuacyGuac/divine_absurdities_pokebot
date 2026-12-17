@@ -1,11 +1,11 @@
 import traceback
 import numpy as np
+from pokebot.belief import toid
+from pokebot.simstate import SimState, make_mon, team_dict
+from pokebot.resolver import cell_value
+from pokebot.matrix_game import solve_matrix_game
+from pokebot.heuristics import heuristic_1
 from poke_env.player import Player
-from belief import toid
-from simstate import SimState, make_mon, team_dict
-from resolver import cell_value
-from matrix_game import solve_matrix_game
-from utility_heuristic import heuristic_1
 
 DEFAULT_EVS = {k: 85 for k in ["hp", "atk", "def", "spa", "spd", "spe"]}
 

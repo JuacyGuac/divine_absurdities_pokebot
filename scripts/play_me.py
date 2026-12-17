@@ -1,10 +1,10 @@
 import asyncio
+from pokebot.teams import load_team_texts, RandomTeamBuilder
+from pokebot.belief import UsageDB
+from pokebot.set_index import build_set_index
+from pokebot.players import MixedStrategyPlayer
+from pokebot.heuristics import heuristic_4
 from poke_env import AccountConfiguration   # older versions: poke_env.player.account_configuration
-from teams_pool import load_team_texts, RandomTeamBuilder
-from belief import UsageDB
-from set_index import build_set_index
-from players import MixedStrategyPlayer
-from utility_heuristic import heuristic_4
 
 async def main():
     texts = load_team_texts()

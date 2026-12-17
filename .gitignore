@@ -1,6 +1,19 @@
-node_modules/
-.venv/
+# Python
 __pycache__/
-teams/ 
-stats/*.json
-results.txt
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Node
+node_modules/
+
+# Downloaded or regenerated data
+.cache/
+data/stats/*.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

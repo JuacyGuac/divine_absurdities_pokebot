@@ -1,8 +1,8 @@
+from pokebot.belief import toid
+from pokebot.calc import speed_stat
 from dataclasses import dataclass, field
 from copy import deepcopy
 from poke_env.data import GenData
-from belief import toid
-from calc import speed_stat
 
 _DEX = GenData.from_gen(5).pokedex
 BOOST_KEYS = ("atk", "def", "spa", "spd", "spe")

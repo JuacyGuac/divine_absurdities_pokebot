@@ -1,12 +1,12 @@
 import asyncio, time
 from poke_env.player import RandomPlayer, SimpleHeuristicsPlayer
-from teams_pool import load_team_texts, RandomTeamBuilder
-from belief import UsageDB
-from set_index import build_set_index
-from players import MixedStrategyPlayer
+from pokebot.teams import load_team_texts, RandomTeamBuilder
+from pokebot.belief import UsageDB
+from pokebot.set_index import build_set_index
+from pokebot.players import MixedStrategyPlayer
+from pokebot.heuristics import heuristic_1, heuristic_2, heuristic_3, heuristic_4
 
 from math import sqrt
-from utility_heuristic import heuristic_1, heuristic_2, heuristic_3, heuristic_4
 
 def wilson(w, n, z=1.96):
     p = w / n

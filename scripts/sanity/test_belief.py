@@ -1,5 +1,5 @@
 from collections import Counter
-from belief import UsageDB
+from pokebot.belief import UsageDB
 
 db = UsageDB("stats/gen5ou-1500.json")
 for _ in range(5):

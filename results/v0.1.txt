@@ -1,0 +1,8 @@
+h4 updating, mixed vs SimpleHeuristics: 35/64 [0.43, 0.66] K=5 errors=0 2.0s/battle
+h4 static, mixed vs SimpleHeuristics: 34/64 [0.41, 0.65] K=5 errors=0 1.9s/battle
+h4 updating, mixed vs h4 static, mixed: 31/64 [0.37, 0.60] K=5 errors=0 5.8s/battle
+h4 updating, mixed vs h4 static, mixed: 17/32 [0.36, 0.69] K=5 errors=0 5.6s/battle
+h1 updating, mixed vs h1 static, mixed: 18/32 [0.39, 0.72] K=5 errors=0 7.1s/battle
+h4 updating, mean vs h4 static, mean: 37/64 [0.46, 0.69] K=5 errors=0 3.9s/battle
+h1 updating, mixed vs h1 static, mixed: 19/32 [0.42, 0.74] K=5 errors=0 4.8s/battle
+h4 updating, mixed vs h4 static, mixed: 20/32 [0.45, 0.77] K=5 errors=0 4.6s/battle

@@ -1,7 +1,7 @@
 from functools import lru_cache
 from poke_env.battle import SideCondition, Move
-from calc import damage_fraction
-from simstate import boost_mult
+from pokebot.calc import damage_fraction
+from pokebot.simstate import boost_mult
 
 HAZARDS = {"stealthrock": (SideCondition.STEALTH_ROCK, 1),
            "spikes": (SideCondition.SPIKES, 3),

@@ -1,5 +1,6 @@
 import os, random, urllib.request
 from poke_env.teambuilder import Teambuilder
+from pokebot.paths import TEAMS_FILE, CACHE_DIR
 
 URLS = [
     "https://pokepast.es/50f999f614051130", # sand teams
@@ -24,12 +25,22 @@ URLS = [
     "https://pokepast.es/67722a9e98a85e54", # dragmag representation
 ]
 
+def read_team_urls(path=TEAMS_FILE):
+    urls = []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.split("#", 1)[0].strip()   # drop comments and blank lines
+            if line:
+                urls.append(line)
+    return urls
+
 def fetch_team(url):
-    req = urllib.request.Request(url + "/raw", headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url.rstrip("/") + "/raw", headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req) as r:
         return r.read().decode("utf-8").replace("\r\n", "\n")
 
-def load_team_texts(urls=URLS, folder="teams"):
+def load_team_texts(urls=None, folder=CACHE_DIR / "teams"):
+    urls = urls or read_team_urls()
     os.makedirs(folder, exist_ok=True)
     texts = []
     for u in urls:

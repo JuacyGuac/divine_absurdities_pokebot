@@ -2,11 +2,11 @@ import asyncio, sys, time
 from math import sqrt
 from poke_env.player import SimpleHeuristicsPlayer
 
-from teams_pool import load_team_texts, RandomTeamBuilder
-from belief import UsageDB
-from set_index import build_set_index
-from players import MixedStrategyPlayer
-from utility_heuristic import heuristic_1, heuristic_4
+from pokebot.teams import load_team_texts, RandomTeamBuilder
+from pokebot.belief import UsageDB
+from pokebot.set_index import build_set_index
+from pokebot.players import MixedStrategyPlayer
+from pokebot.heuristics import heuristic_1, heuristic_4
 
 FMT = "gen5ou"
 K = 5

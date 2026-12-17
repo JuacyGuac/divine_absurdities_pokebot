@@ -1,4 +1,4 @@
-from calc import damage_fraction
+from pokebot.calc import damage_fraction
 latios = {"name": "Latios", "opts": {"level": 100, "nature": "Timid", "item": "Choice Specs",
           "evs": {"hp": 0, "atk": 0, "def": 0, "spa": 252, "spd": 4, "spe": 252}}}
 heatran = {"name": "Heatran", "opts": {"level": 100, "nature": "Calm", "ability": "Flash Fire",
