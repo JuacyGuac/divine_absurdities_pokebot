@@ -12,7 +12,7 @@ dependencies = ["poke-env==0.17.0", "numpy", "scipy"]
 dev = ["pytest"]
 
 [tool.setuptools.packages.find]
-include = ["pokebot*"]
+include = ["pokebot*", "harness"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
